@@ -199,7 +199,7 @@ function Footer() {
       </div>
 
       <p className="mx-auto mt-12 max-w-6xl border-t border-white/10 pt-6 text-center text-xs uppercase tracking-[0.2em] text-white/45">
-        © {new Date().getFullYear()} Willian Bonazzoli.
+        (c) {new Date().getFullYear()} Willian Bonazzoli.
       </p>
     </footer>
   );
